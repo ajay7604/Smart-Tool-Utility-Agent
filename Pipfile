@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+langgraph = "*"
+langchain-openai = "*"
+langsmith = "*"
+langserve = "*"
+fastapi = "*"
+uvicorn = "*"
+python-dotenv = "*"
+sse-starlette = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.15"
